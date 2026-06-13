@@ -1,0 +1,6 @@
+{
+  "name": "Explore Sri Lanka",
+  "description": "Premium tourism mobile platform to discover Sri Lanka, featuring smart trip planning, offline maps, and interactive Gemini travel assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
